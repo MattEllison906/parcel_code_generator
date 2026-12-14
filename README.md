@@ -31,4 +31,4 @@ java ParcelCodeGeneratorApp
 
 ## Screenshots
 
-![Generator](delivery.png)
+![Code Generator](delivery.png)
