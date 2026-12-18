@@ -1,7 +1,7 @@
 # Parcel Code Generator
 
 ## Overview
-A Java terminal application developed for a fictional freight company. The app generates parcel tracking codes formatted using a combination of the sender's first name; the parcel's destination town; a user-selected special character chosen from an array of options and the parcel number. This was submitted as a CA during my Higher Diploma in Cybersecurity on December 13th, 2026. It has not yet been graded.
+A Java terminal application developed for a fictional freight company. The app generates parcel tracking codes formatted using a combination of the sender's first name; the parcel's destination town; a user-selected special character chosen from an array of options and the parcel number. This was submitted as a CA during my Higher Diploma in Cybersecurity on December 13th, 2026. It received a First Class Honours-equivalent grade of 75%.
 
 ## Features
 
